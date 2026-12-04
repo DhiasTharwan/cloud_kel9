@@ -1,0 +1,44 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd \"c:\\\\1TUGAS SEMESTER 4\\\\IAE\\\\Laravel\\\\Laravel\" ; php test\\.php$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd c:\\\\Users\\\\dhias\\\\Downloads\\\\Laravel\\\\disini ; php artisan migrate$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd c:\\\\Users\\\\dhias\\\\Downloads\\\\Laravel\\\\disini ; php artisan route:list --name=products$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd c:\\\\Users\\\\dhias\\\\Downloads\\\\Laravel\\\\disini ; php artisan view:clear ; php artisan cache:clear$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd c:\\\\Users\\\\dhias\\\\Downloads\\\\Laravel\\\\disini; php artisan view:clear; php artisan cache:clear$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd c:\\\\Users\\\\dhias\\\\Downloads\\\\Laravel\\\\disini; php artisan make:migration add_payment_method_to_transactions_table --table=transactions$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd c:\\\\Users\\\\dhias\\\\Downloads\\\\Laravel\\\\disini; php artisan migrate$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd c:\\\\Users\\\\dhias\\\\Downloads\\\\Laravel\\\\disini; php -l resources/views/dashboard\\.blade\\.php$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd c:\\\\Users\\\\dhias\\\\Downloads\\\\Laravel\\\\disini ; php artisan route:list --name=orders$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^cd c:\\\\Users\\\\dhias\\\\Downloads\\\\Laravel\\\\disini ; php -l resources/views/dashboard\\.blade\\.php$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
